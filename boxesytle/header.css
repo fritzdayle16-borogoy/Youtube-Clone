@@ -1,0 +1,148 @@
+.right-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 180px;
+    flex-shrink: 0;
+    background-color: lightgreen;
+}
+
+.left-header {
+    display: flex;
+    width: 200px;
+    padding-left: 20px;
+    padding-top: 10px;
+    background-color: lightblue;
+}
+
+.main-header {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 60px;
+
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(240, 233, 233);
+
+    z-index: 100;
+}
+
+
+.middle-header {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    margin-left: 70px;
+    margin-right: 35px;
+    max-width: 600px;
+    background-color: blue;
+
+
+}
+
+.search-box {
+    flex: 1;
+    height: 40px;
+    padding-left: 10px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(229, 221, 221);
+    border-radius: 2px;
+    box-shadow: 1px 2px 3px rgba(0,0,0,0.05);
+    width: 0;
+}
+
+.search-box::placeholder {
+    font-size: 15px;
+    font-family: roboto, arial;
+}
+
+.hamburger-menu {
+    padding-top: 4px;
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+    margin-top: 2px;
+}
+
+.youtube-logo {
+    width: 90px;
+    height: 30px;
+    padding-top: 8px;
+}
+
+
+.upload-picture {
+    height: 24px;
+}
+
+.voice-search {
+    height: 24px;
+}
+
+.notify {
+    height: 24px;
+}
+
+.Profile {
+    height: 32px;
+    border-radius: 16px;
+    margin-right: 8px;
+    
+}
+
+.icon-search {
+    height: 39px;
+    width: 60px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(228, 217, 217);
+    border-radius: 2px;
+    box-shadow: 1px 2px 3px rgba(0,0,0,0.05);
+    margin-left: -1px;
+    margin-right: 10px;
+}
+
+.search-icon {
+    height: 25px;
+    margin-top:  4px;
+}
+
+.search-voice {
+    height: 39px;
+    width: 40px;
+    border-radius: 19px;
+    border: none;
+    background-color: rgb(248, 244, 244);
+}
+
+.search {
+    height: 23px;
+    margin-top: 4px;
+}
+
+.notifications-bell-icon {
+    position: relative;
+}
+
+.notifications-numbers {
+    position: absolute;
+    background-color: rgb(208, 44, 44);
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 9px;
+    top: -2px;
+    right: -5px;
+    padding-top: 2px;
+    padding-right: 6px;
+    padding-left: 6px;
+    padding-bottom: 2px;
+}

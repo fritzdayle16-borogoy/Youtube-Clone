@@ -3,7 +3,7 @@
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    width: 180px;
+    width: 200px;
     flex-shrink: 0;
     background-color: lightgreen;
 }
@@ -130,6 +130,7 @@
 
 .notifications-bell-icon {
     position: relative;
+    border: 1px solid red;
 }
 
 .notifications-numbers {

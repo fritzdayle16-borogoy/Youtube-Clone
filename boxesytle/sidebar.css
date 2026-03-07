@@ -10,7 +10,7 @@
 
 .sidebar-link {
     background-color: lightpink;
-    height: 70px;
+    height: 60px;
     margin-bottom: 2px;
     display: flex;
     justify-content: center;
@@ -23,7 +23,7 @@
 }
 
 .sidebar-link img {
-    height: 20px;
+    height: 15px;
     margin-bottom: 8px;
 }
 
@@ -32,16 +32,19 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
-.icon-search {
+.icon-search,
+.search-voice{
+    display: flex;
+    justify-content: center;
+    align-items: center;
     position: relative;
 }
 
 .tooltip {
     position: absolute;
     bottom: -25px;
-    right: 0;
-    background-color: hsl(0, 0%, 98%);
-    color: black;
+    background-color: hsl(0, 0%, 29%);
+    color: white;
     padding-right: 8px;
     padding-left: 8px;
     padding-top: 4px;
@@ -51,8 +54,15 @@
     font-family: sans-serif;
     border-radius: 2px;
     opacity: 0;
+    transition: opacity 0.2s;
+    pointer-events: none;
+    white-space: nowrap;
 }
 
 .icon-search:hover .tooltip {
+    opacity: 1;
+}
+
+.search-voice:hover .tooltip {
     opacity: 1;
 }

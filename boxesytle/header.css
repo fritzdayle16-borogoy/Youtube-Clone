@@ -112,7 +112,6 @@
 
 .search-icon {
     height: 25px;
-    margin-top:  4px;
 }
 
 .search-voice {
@@ -125,7 +124,6 @@
 
 .search {
     height: 23px;
-    margin-top: 4px;
 }
 
 .notifications-bell-icon {
@@ -146,4 +144,40 @@
     padding-right: 6px;
     padding-left: 6px;
     padding-bottom: 2px;
+}
+
+.icon-search,
+.search-voice,
+.notifications-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.icon-search .tooltip,
+.search-voice .tooltip,
+.notifications-icons .tooltip {
+    position: absolute;
+    bottom: -25px;
+    background-color: hsl(0, 0%, 29%);
+    color: white;
+    padding-right: 8px;
+    padding-left: 8px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    font-size: 10px;
+    font-weight: bold;
+    font-family: sans-serif;
+    border-radius: 2px;
+    opacity: 0;
+    transition: opacity 0.2s;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.icon-search:hover .tooltip,
+.search-voice:hover .tooltip,
+.notifications-icons:hover .tooltip {
+    opacity: 1;
 }

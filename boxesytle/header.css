@@ -83,7 +83,7 @@
     height: 24px;
 }
 
-.voice-search {
+.youtubeapp {
     height: 24px;
 }
 
@@ -148,7 +148,10 @@
 
 .icon-search,
 .search-voice,
-.notifications-icons {
+.notifications-icons,
+.youtubeapplication, 
+.notifications-bell-icon,
+.notification-profile {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -157,7 +160,10 @@
 
 .icon-search .tooltip,
 .search-voice .tooltip,
-.notifications-icons .tooltip {
+.notifications-icons .tooltip,
+.youtubeapplication .tooltip,
+.notifications-bell-icon .tooltip,
+.notification-profile .tooltip {
     position: absolute;
     bottom: -25px;
     background-color: hsl(0, 0%, 29%);
@@ -178,6 +184,9 @@
 
 .icon-search:hover .tooltip,
 .search-voice:hover .tooltip,
-.notifications-icons:hover .tooltip {
+.notifications-icons:hover .tooltip, 
+.youtubeapplication:hover .tooltip,
+.notifications-bell-icon:hover .tooltip, 
+.notification-profile:hover .tooltip {
     opacity: 1;
 }

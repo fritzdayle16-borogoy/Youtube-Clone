@@ -5,7 +5,6 @@
     align-items: center;
     width: 200px;
     flex-shrink: 0;
-    background-color: lightgreen;
 }
 
 .left-header {
@@ -13,7 +12,6 @@
     width: 200px;
     padding-left: 20px;
     padding-top: 10px;
-    background-color: lightblue;
 }
 
 .main-header {
@@ -42,7 +40,6 @@
     margin-left: 70px;
     margin-right: 35px;
     max-width: 600px;
-    background-color: blue;
 
 
 }
@@ -128,7 +125,6 @@
 
 .notifications-bell-icon {
     position: relative;
-    border: 1px solid red;
 }
 
 .notifications-numbers {

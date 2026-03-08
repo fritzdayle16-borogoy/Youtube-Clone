@@ -18,6 +18,13 @@ body {
 .picture {
     width: 100%;
     margin-bottom: 8px;
+    cursor: pointer;
+    transition: transform 0.3s;
+    transition: cursor 0.3s;
+}
+
+.picture:hover {
+    transform: scale(1.05);
 }
 
 
@@ -69,6 +76,7 @@ body {
 
 .picture-view {
     position: relative;
+    overflow: hidden;
 }
 
 .video-time {

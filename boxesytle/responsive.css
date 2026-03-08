@@ -1,0 +1,18 @@
+@media (max-width: 1200px){
+    .box-grid-layout {
+        grid-template-columns: 1fr 1fr 1fr ;
+    }
+}
+
+@media (max-width: 900px){
+    .box-grid-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 500px){
+    .box-grid-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
